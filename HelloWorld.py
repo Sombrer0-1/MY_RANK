@@ -55,6 +55,7 @@ def main():
     data = load_input_json('input.json')
     features, target, universities = process_data(data)
     save_features(features, target, universities)
+    print('傻逼')
 
 if __name__ == '__main__':
     main()
