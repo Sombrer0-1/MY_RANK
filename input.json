@@ -1,0 +1,392 @@
+{
+  "清华大学": {
+    "city": "Beijing",
+    "is_C9": 1,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 11,
+    "ARWU": 1,
+    "QS": 20,
+    "Latitude": 39.99973,
+    "Longitude": 116.32642
+  },
+  "北京大学": {
+    "city": "Beijing",
+    "is_C9": 1,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 5,
+    "ARWU": 2,
+    "QS": 14,
+    "Latitude": 39.99973,
+    "Longitude": 116.31642
+  },
+  "浙江大学": {
+    "city": "Hangzhou",
+    "is_C9": 1,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 10,
+    "ARWU": 3,
+    "QS": 47,
+    "Latitude": 30.25961,
+    "Longitude": 120.12347
+  },
+  "上海交通大学": {
+    "city": "Shanghai",
+    "is_C9": 1,
+    "word_number_in_name": 5,
+    "strokes_of_first_character": 3,
+    "ARWU": 4,
+    "QS": 45,
+    "Latitude": 31.20340,
+    "Longitude": 121.59233
+  },
+  "复旦大学": {
+    "city": "Shanghai",
+    "is_C9": 1,
+    "word_number_in_name": 3,
+    "strokes_of_first_character": 14,
+    "ARWU": 5,
+    "QS": 39,
+    "Latitude": 31.29984,
+    "Longitude": 121.51022
+  },
+  "南京大学": {
+    "city": "Nanjing",
+    "is_C9": 1,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 9,
+    "ARWU": 6,
+    "QS": 145,
+    "Latitude": 32.05840,
+    "Longitude": 118.79647
+  },
+  "中国科学技术大学": {
+    "city": "Hefei",
+    "is_C9": 1,
+    "word_number_in_name": 5,
+    "strokes_of_first_character": 4,
+    "ARWU": 7,
+    "QS": 133,
+    "Latitude": 31.84102,
+    "Longitude": 117.26506
+  },
+  "华中科技大学": {
+    "city": "Wuhan",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 8,
+    "ARWU": 8,
+    "QS": 300,
+    "Latitude": 30.59310,
+    "Longitude": 114.41537
+  },
+  "武汉大学": {
+    "city": "Wuhan",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 8,
+    "ARWU": 9,
+    "QS": 194,
+    "Latitude": 30.53915,
+    "Longitude": 114.36780
+  },
+  "西安交通大学": {
+    "city": "Xi'an",
+    "is_C9": 1,
+    "word_number_in_name": 5,
+    "strokes_of_first_character": 6,
+    "ARWU": 10,
+    "QS": 295,
+    "Latitude": 34.24932,
+    "Longitude": 108.99320
+  },
+  "中山大学": {
+    "city": "Guangzhou",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 3,
+    "ARWU": 11,
+    "QS": 331,
+    "Latitude": 23.09422,
+    "Longitude": 113.30089
+  },
+  "哈尔滨工业大学": {
+    "city": "Harbin",
+    "is_C9": 1,
+    "word_number_in_name": 7,
+    "strokes_of_first_character": 9,
+    "ARWU": 12,
+    "QS": 252,
+    "Latitude": 45.73977,
+    "Longitude": 126.63491
+  },
+  "北京航空航天大学": {
+    "city": "Beijing",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 5,
+    "ARWU": 13,
+    "QS": 452,
+    "Latitude": 39.98148,
+    "Longitude": 116.34445
+  },
+  "同济大学": {
+    "city": "Shanghai",
+    "is_C9": 0,
+    "word_number_in_name": 3,
+    "strokes_of_first_character": 6,
+    "ARWU": 14,
+    "QS": 192,
+    "Latitude": 31.21645,
+    "Longitude": 121.50631
+  },
+  "东南大学": {
+    "city": "Nanjing",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 5,
+    "ARWU": 15,
+    "QS": 428,
+    "Latitude": 32.06003,
+    "Longitude": 118.84112
+  },
+  "四川大学": {
+    "city": "Chengdu",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 5,
+    "ARWU": 16,
+    "QS": 336,
+    "Latitude": 30.63114,
+    "Longitude": 104.08801
+  },
+  "吉林大学": {
+    "city": "Changchun",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 6,
+    "ARWU": 17,
+    "QS": 497,
+    "Latitude": 43.88094,
+    "Longitude": 125.32599
+  },
+  "北京理工大学": {
+    "city": "Beijing",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 5,
+    "ARWU": 18,
+    "QS": 302,
+    "Latitude": 39.96348,
+    "Longitude": 116.30772
+  },
+  "南开大学": {
+    "city": "Tianjin",
+    "is_C9": 0,
+    "word_number_in_name": 3,
+    "strokes_of_first_character": 9,
+    "ARWU": 19,
+    "QS": 377,
+    "Latitude": 39.11887,
+    "Longitude": 117.16540
+  },
+  "天津大学": {
+    "city": "Tianjin",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 4,
+    "ARWU": 20,
+    "QS": 269,
+    "Latitude": 39.10921,
+    "Longitude": 117.17629
+  },
+  "山东大学": {
+    "city": "Jinan",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 3,
+    "ARWU": 21,
+    "QS": 316,
+    "Latitude": 36.67776,
+    "Longitude": 117.05520
+  },
+  "中南大学": {
+    "city": "Changsha",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 4,
+    "ARWU": 22,
+    "QS": 431,
+    "Latitude": 28.16286,
+    "Longitude": 112.93509
+  },
+  "西北工业大学": {
+    "city": "Xi'an",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 6,
+    "ARWU": 23,
+    "QS": 547,
+    "Latitude": 34.24851,
+    "Longitude": 108.92876
+  },
+  "华南理工大学": {
+    "city": "Guangzhou",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 6,
+    "ARWU": 24,
+    "QS": 385,
+    "Latitude": 23.15175,
+    "Longitude": 113.33889
+  },
+  "大连理工大学": {
+    "city": "Dalian",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 3,
+    "ARWU": 28,
+    "QS": 482,
+    "Latitude": 38.88272,
+    "Longitude": 121.52707
+  },
+  "兰州大学": {
+    "city": "Lanzhou",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 5,
+    "ARWU": 29,
+    "QS": 721,
+    "Latitude": 36.04982,
+    "Longitude": 103.85984
+  },
+  "北京师范大学": {
+    "city": "Beijing",
+    "is_C9": 0,
+    "word_number_in_name": 5,
+    "strokes_of_first_character": 5,
+    "ARWU": 30,
+    "QS": 271,
+    "Latitude": 39.96172,
+    "Longitude": 116.36659
+  },
+  "重庆大学": {
+    "city": "Chongqing",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 9,
+    "ARWU": 31,
+    "QS": 489,
+    "Latitude": 29.56495,
+    "Longitude": 106.46446
+  },
+  "电子科技大学": {
+    "city": "Chengdu",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 5,
+    "ARWU": 32,
+    "QS": 451,
+    "Latitude": 30.75663,
+    "Longitude": 103.94141
+  },
+  "中国农业大学": {
+    "city": "Beijing",
+    "is_C9": 0,
+    "word_number_in_name": 5,
+    "strokes_of_first_character": 4,
+    "ARWU": 33,
+    "QS": 484,
+    "Latitude": 40.01112,
+    "Longitude": 116.35925
+  },
+  "湖南大学": {
+    "city": "Changsha",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 12,
+    "ARWU": 34,
+    "QS": 448,
+    "Latitude": 28.18182,
+    "Longitude": 112.94276
+  },
+  "东北大学": {
+    "city": "Shenyang",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 5,
+    "ARWU": 35,
+    "QS": 730,
+    "Latitude": 41.76972,
+    "Longitude": 123.42631
+  },
+  "华东师范大学": {
+    "city": "Shanghai",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 6,
+    "ARWU": 36,
+    "QS": 501,
+    "Latitude": 31.23170,
+    "Longitude": 121.45847
+  },
+  "厦门大学": {
+    "city": "Xiamen",
+    "is_C9": 0,
+    "word_number_in_name": 4,
+    "strokes_of_first_character": 5,
+    "ARWU": 37,
+    "QS": 362,
+    "Latitude": 24.43752,
+    "Longitude": 118.09719
+  },
+  "中国海洋大学": {
+    "city": "Qingdao",
+    "is_C9": 0,
+    "word_number_in_name": 5,
+    "strokes_of_first_character": 4,
+    "ARWU": 38,
+    "QS": 801,
+    "Latitude": 36.06980,
+    "Longitude": 120.32884
+  },
+  "西北农林科技大学": {
+    "city": "Xianyang",
+    "is_C9": 0,
+    "word_number_in_name": 7,
+    "strokes_of_first_character": 6,
+    "ARWU": 39,
+    "QS": 851,
+    "Latitude": 34.29794,
+    "Longitude": 108.07171
+  },
+  "中央民族大学": {
+    "city": "Beijing",
+    "is_C9": 0,
+    "word_number_in_name": 5,
+    "strokes_of_first_character": 5,
+    "ARWU": 40,
+    "QS": 1001,
+    "Latitude": 39.95931,
+    "Longitude": 116.32384
+  },
+  "国防科技大学": {
+    "city": "Changsha",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 6,
+    "ARWU": 999,
+    "QS": 999,
+    "Latitude": 28.22076,
+    "Longitude": 112.99963
+  },
+  "中国人民大学": {
+    "city": "Beijing",
+    "is_C9": 0,
+    "word_number_in_name": 6,
+    "strokes_of_first_character": 4,
+    "ARWU": 18,
+    "QS": 601,
+    "Latitude": 39.96995,
+    "Longitude": 116.32566
+  }
+}
