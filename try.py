@@ -1,9 +1,12 @@
+# 用于搜索使大连理工大学排名第一的参数组合
+# 需要在 GPU 上运行，确保安装了 PyTorch 和 tqdm 库
 import json
 import pandas as pd
 import numpy as np
 import torch
 import hashlib
 import itertools
+from tqdm import tqdm
 
 def stable_hash(text):
     return int(hashlib.sha256(text.encode('utf-8')).hexdigest(), 16) % 1000
@@ -34,11 +37,11 @@ def compute_score_gpu(df_tensor, params):
     w1, w2, w3, w4, w5 = params[:, 0:1], params[:, 1:2], params[:, 2:3], params[:, 3:4], params[:, 4:5]
 
     score = (
-        w1 * strokes ** 2.5 +
-        w2 * words * torch.log1p(lat) -
-        w3 * torch.cos(lon) * qs +
-        w4 * torch.sqrt(arwu + 286) +
-        w5 * (city % 16) ** 4.15
+        w1 * (10 - strokes) ** 2.0 +  # 笔画数越少分数越高
+        w2 * words +  # 简化词数计算
+        w3 * torch.exp(-qs/500) +  # QS排名越小分数越高，用指数衰减
+        w4 * (arwu + 100) ** 0.75 +  # ARWU加权放大，但用0.75次方避免差距过大
+        w5 * torch.sin(lat/30) * torch.cos(lon/60)  # 地理位置影响
     )
     return score
 
@@ -48,7 +51,7 @@ def generate_param_grid(weight_range):
 
 def find_best_param(df, scores, param_grid):
     dlut_idx = df[df['university'] == '大连理工大学'].index[0]
-    for i, score_row in enumerate(scores):
+    for i, score_row in tqdm(enumerate(scores), total=len(scores), desc="🔍 搜索最优参数"):
         top_idx = torch.argmax(score_row).item()
         if top_idx == dlut_idx:
             return param_grid[i], score_row
@@ -67,8 +70,14 @@ def main():
     df_tensor = df_to_tensor(df)
 
     print("🧮 生成参数网格...")
-    weight_range = np.arange(0.1, 10.1, 0.5)  # 0.1到10，步长0.5，保证全是正数且不含0
+    weight_range = np.arange(0.01, 2.01, 0.1)  # 更小的范围，更细的步长
     param_grid = generate_param_grid(weight_range)
+    
+    # 打印大连理工大学的指标值
+    dlut_idx = df[df['university'] == '大连理工大学'].index[0]
+    print("\n📊 大连理工大学的指标值：")
+    for col in ['strokes_of_first_character', 'word_number_in_name', 'QS', 'ARWU', 'Latitude', 'Longitude', 'city_factor']:
+        print(f"{col}: {df.loc[dlut_idx, col]}")
 
     print(f"📊 总参数组合数量: {param_grid.shape[0]}")
 
