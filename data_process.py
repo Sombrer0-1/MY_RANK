@@ -29,11 +29,11 @@ def process_data(data):
 
     # ---------- 逆天公式计算排名 ----------
     score = (
-        0.11 * df['strokes_of_first_character']**2.5 +
-        0.323 * df['word_number_in_name'] * np.log1p(df['Latitude']) -
-        0.36 * np.cos(df['Longitude']) * df['QS'] +
-        0.88 * np.sqrt(df['ARWU'] + 286) +
-        0.11 * (df['city_factor'] % 16) ** 4.15
+        0.11 * (10 - df['strokes_of_first_character']) ** 2.0 +  # 笔画数越少分数越高
+        0.48 * df['word_number_in_name'] +  # 简化词数计算
+        0.01 * np.exp(-df['QS']/500) +  # QS排名越小分数越高，用指数衰减
+        0.01 * (df['ARWU'] + 100) ** 0.75 +  # ARWU加权放大，但用0.75次方避免差距过大
+        0.91 * np.sin(df['Latitude']/30) * np.cos(df['Longitude']/60)  # 地理位置影响
     )
     
     target = score  # 越小越强，target 代表“逆天排名分”
@@ -43,8 +43,8 @@ def save_features(features, target, universities):
     features['target_ARWU'] = target
     features['university'] = universities
 
-    # 按 target 排序：越小越靠前
-    features_sorted = features.sort_values(by='target_ARWU', ascending=True)
+    # 按 target 排序：越大越靠前
+    features_sorted = features.sort_values(by='target_ARWU', ascending=False)
 
     # 保存到 CSV
     features_sorted.to_csv('features.csv', index=False, encoding='utf-8-sig')
